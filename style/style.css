@@ -1,0 +1,367 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: white;
+}
+.container{
+    width: 1140px;
+    margin: 0 auto;
+}
+.header-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+    margin-right: 15px;
+    font-family: 'RB';
+    font-size: 18px;
+    line-height: 21px;
+}
+.header-top ul{
+    display: flex;
+    list-style: none;
+}
+.header-top a:hover {
+    color: #EF4423;
+    transition: 300ms;
+}
+.logo p{
+    text-align: center;
+    font-size: 18px;
+    line-height: 21px;
+}
+.header-content{
+    text-align: center;
+}
+
+header {
+    margin-bottom: 36px;
+}
+
+.main-box{
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+
+.main-box h2{
+    font-size: 19px;
+    line-height: 22px;
+    font-family: 'RR';
+}
+
+.main-box p{
+    font-size: 16px;
+    line-height: 19px;
+    font-family: 'RR';
+    font-weight: normal;
+}
+
+  
+    nav ul {
+      display: none; /* потом можно сделать бургер-меню */
+    }
+  
+    .logo p {
+      font-size: 16px;
+    }
+.news-one{
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    background: #B71C1C;
+    
+    
+    
+}
+
+.news-one h2{
+    font-size: 19px;
+    line-height: 22px;
+    color: #FFFFFF;
+    font-family: 'RB';
+    margin:10px 15px;
+}
+
+.news-one p{
+    font-size: 16px;
+    line-height: 19px;
+    color: #EBEBEB;
+   
+}
+.news-two{
+    width: 25%;
+    top: 414px;
+    left: 350px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    background: #6A1B9A;
+}
+
+.news-two h2{
+    font-size: 19px;
+    line-height: 22px;
+    color: #FFFFFF;
+    font-family: 'RB';
+    margin: 15px 15px 9px 15px;
+}
+.news-two p{
+    font-size: 16px;
+    line-height: 19px;
+    color: #EBEBEB;
+    margin: 0 15px 8px 15px;
+}
+
+.news-three {
+    width: 25%;
+    top: 414px;
+    left: 700px;
+    background: #303F9F;
+    display: flex;
+    flex-grow: 1;
+    flex-direction: column;
+}
+.news-three h2{
+    font-size: 19px;
+    line-height: 22px;
+    color: #FFFFFF;
+    margin: 10px 15px;
+
+}
+
+.news-three p{
+    font-size: 16px;
+    line-height: 19px;
+    color: #EBEBEB;
+    margin: 0 15px 0 15px;
+}
+
+.news-four{
+    width: 25%;
+    top: 414px;
+    left: 1050px;
+    display: flex;
+    flex-grow: 1;
+    flex-direction: column;
+    background: #00695C;
+    
+}
+.containerenhanced{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.news-four h2{
+    font-size: 19px;
+    line-height: 22px;
+    color: #FFFFFF;
+    margin: 15px 15px 8px  15px;
+}
+.news-four p{
+    font-size: 16px;
+    line-height: 19px;
+    color: #EBEBEB;
+    margin: 0 15px 25px 15px;
+}
+
+
+.text h3 {
+    font-size: 22px;
+    line-height: 26px;
+    color: #3A3838;
+    font-family: 'RB';
+    margin: 40px 570px;
+}
+
+.box-2{
+    margin-bottom: 50px;
+    background: #EDEDED;
+    display: flex;
+}
+
+.right h3{
+    font-size: 22px;
+    line-height: 26px;
+    color: #3A3838;
+    margin: 20px 0 30px 30px;
+    font-family: 'RB';
+}
+.right p{
+    font-size: 18px;
+    width: 540px;
+    line-height: 21px;
+    color: #686868;
+    margin: 0 0 30px 30px;
+}
+
+footer{
+    background: #3A3838;
+    padding-top: 27px;
+    padding-bottom: 57px;
+}
+
+.footer-left img{
+    margin-top: 28px;
+}
+.footer-left p{
+    font-size: 18px;
+    line-height: 21px;
+    font-family: 'RB';
+    color: #FFFFFF;
+}
+
+.footer-left p{
+    padding-bottom: 29px;
+}
+ 
+.footer-right ul{
+    display: flex;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+.footer-right a:hover{
+    color: #EF4423;
+    transition: 300ms;
+}
+.footer-right ul a{
+    text-decoration: none;
+    color: white;
+    margin-right: 15px;
+    font-family: 'RB';
+    font-size: 18px;
+    line-height: 21px;
+}
+.footer-right ul{
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.footer-box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+@media (max-width: 600px) {
+
+    /* Общие настройки */
+    .container {
+      width: 95%;
+      padding: 0 10px;
+      margin: 0 auto;
+    }
+  
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+  
+    /* Шапка */
+    .header-top {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+  
+    .header-top ul {
+      display: none; /* меню можно потом сделать бургером */
+    }
+  
+    .logo p {
+      font-size: 16px;
+    }
+  
+    .header-content img {
+      width: 100%;
+      height: auto;
+    }
+  
+    /* Основные новости */
+    .main-box {
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+  
+    .news-one,
+    .news-two,
+    .news-three,
+    .news-four {
+      width: 100%;
+      max-width: 500px;
+    }
+  
+    .news-one h2,
+    .news-two h2,
+    .news-three h2,
+    .news-four h2 {
+      font-size: 18px;
+    }
+  
+    .news-one p,
+    .news-two p,
+    .news-three p,
+    .news-four p {
+      font-size: 14px;
+    }
+  
+    /* Заголовок "Main News" */
+    .text h3 {
+      font-size: 20px;
+      margin: 20px auto;
+      text-align: center;
+    }
+  
+    /* Второй блок */
+    .containerenhanced {
+      flex-direction: column;
+      align-items: center;
+      padding: 10px;
+      text-align: center;
+    }
+  
+    .right h3 {
+      font-size: 18px;
+      margin: 10px 0;
+    }
+  
+    .right p {
+      font-size: 14px;
+      width: 100%;
+      margin: 0;
+    }
+  
+    /* Футер */
+    footer {
+      padding: 30px 0;
+    }
+  
+    .footer-box {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 10px;
+    }
+  
+    .footer-right ul {
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+  
+    .footer-right a {
+      font-size: 16px;
+    }
+  }
